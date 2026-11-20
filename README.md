@@ -24,6 +24,14 @@
 
 *This table grows as new projects ship.*
 
+## Building in Public on Instagram
+
+I document every build — live demos, honest numbers, and one free tool at a time — on Instagram.
+
+**[@krrishx.ai](https://www.instagram.com/krrishx.ai)** — 28 free browser tools, a Minecraft bot platform (MineAFK), and a daily open-source series, shown working, not just announced.
+
+Recent series: 7 Days of Demos (21–27 Nov) — replacing launch posters with real screen-recorded Reels.
+
 ### GitHub stats
 
 <p>
